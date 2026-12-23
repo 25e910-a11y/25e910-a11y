@@ -25,6 +25,10 @@ I'm an Electrical and Electronics Engineering student at PSG College of Technolo
 
 Power systems, energy monitoring, ESP32, PZEM-004T, IoT, embedded systems, sensors, MATLAB, electrical maintenance
 
+## Websites for small businesses
+
+I also build simple websites for shops, offices and small businesses: phone-friendly pages in English, Tamil or both, with call and WhatsApp buttons, Google Business Profile and Search Console set up. Email me for a quote. Details are on [my portfolio](https://25e910-a11y.github.io/mutharasappan.github.io/#websites).
+
 ## Contact
 
 Email: mutharasappanarunachalam@gmail.com
