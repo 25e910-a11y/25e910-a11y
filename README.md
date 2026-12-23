@@ -7,14 +7,14 @@ I'm an Electrical and Electronics Engineering student at PSG College of Technolo
 
 ## What I'm working on
 
-- **GridSense:** a power monitoring and fault localisation system. It's our entry to the Vishwakarma Awards 2026-27 (Sustainable Energy theme), now in Stage 3, prototype development.
+- **GridSense:** a power monitoring and fault localisation system. It's our entry to the Vishwakarma Awards 2026-27 (Sustainable Energy theme), We built the working prototype and submitted it for Stage 3 in December 2026.
 - **ToD Auto-Pilot:** a device that moves loads to cheaper hours under Time-of-Day tariffs to bring the electricity bill down. Version 2 monitors and controls three loads at a time.
 
 ## Competitions
 
 - 1st place, Sparkathon 2.0, Concetto'26, IIT (ISM) Dhanbad, with my classmate D K Mosi Keeran
 - 3rd place, Aeroglide, Concetto'26, IIT (ISM) Dhanbad, with D K Mosi Keeran
-- Stage 3, Vishwakarma Awards 2026-27, Maker Bhavan Foundation
+- Stage 3 prototype submitted, Vishwakarma Awards 2026-27, Maker Bhavan Foundation
 
 ## Industrial training
 
