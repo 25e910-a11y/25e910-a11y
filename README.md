@@ -7,7 +7,7 @@ I'm an Electrical and Electronics Engineering student at PSG College of Technolo
 
 ## What I'm working on
 
-- **GridSense:** a power monitoring and fault localisation system. It's our entry to the Vishwakarma Awards 2026-27 (Sustainable Energy theme), We built the working prototype and submitted it for Stage 3 in December 2026. It started as our college project, the IoT Power Monitoring and Fault Identification System.
+- **GridSense:** a power monitoring and fault localisation system. It's our entry to the Vishwakarma Awards 2026-27 (Sustainable Energy theme). We built the working prototype and submitted it for Stage 3 in December 2026. It started as our college project, the IoT Power Monitoring and Fault Identification System.
 - **ToD Auto-Pilot:** a device that moves loads to cheaper hours under Time-of-Day tariffs to bring the electricity bill down. Version 2 monitors and controls three loads at a time.
 
 ## Competitions
