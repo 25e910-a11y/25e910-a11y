@@ -1,29 +1,29 @@
 # Hi, I'm Mutharasappan Arunachalam
 
-I'm an Electrical and Electronics Engineering student at PSG College of Technology, Coimbatore (B.E. Sandwich, 2025 to 2029). I build hardware that measures electrical power, finds faults and shifts loads to cheaper hours.
+I'm an Electrical and Electronics Engineering student at PSG College of Technology, Coimbatore (B.E. Sandwich, 2025 to 2029). I build hardware that measures electrical power, finds faults and shifts loads to cheaper hours, and I test it on real mains.
 
-- **Portfolio:** https://25e910-a11y.github.io/mutharasappan.github.io/
-- **LinkedIn:** https://www.linkedin.com/in/mutharasappan-arunachalam/
+[Portfolio](https://25e910-a11y.github.io/mutharasappan.github.io/) · [CV](https://25e910-a11y.github.io/mutharasappan.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/mutharasappan-arunachalam/)
 
-## What I'm working on
+## Projects
 
-- **GridSense:** a power monitoring and fault localisation system. It's our entry to the Vishwakarma Awards 2026-27 (Sustainable Energy theme), now in Stage 3, prototype development.
-- **ToD Auto-Pilot:** a device that moves loads to cheaper hours under Time-of-Day tariffs to bring the electricity bill down. Version 2 monitors and controls three loads at a time.
+- **[GridSense](https://github.com/25e910-a11y/GridSense):** power monitoring and fault localisation, our Vishwakarma Awards 2026-27 entry (team of three). Our one-phase prototype (XIAO ESP32-S3, PZEM-004T V4) logged 3.75 hours of live mains, 1,102 readings, before we submitted it for Stage 3 in December 2026. It started as our college project, the IoT Based Power Monitoring and Fault Identification System.
+- **[ToD Auto-Pilot](https://25e910-a11y.github.io/mutharasappan.github.io/projects/tod-auto-pilot/):** a smart socket that keeps loads off in the peak hours of a Time-of-Day tariff. Version 2 controls three loads at a time. Capstone project at PSG Tech.
+- **[River waste capture and source tracing](https://25e910-a11y.github.io/mutharasappan.github.io/projects/river-waste-sparkathon/):** a design that won 1st place at Sparkathon 2.0.
 
 ## Competitions
 
 - 1st place, Sparkathon 2.0, Concetto'26, IIT (ISM) Dhanbad, with my classmate D K Mosi Keeran
 - 3rd place, Aeroglide, Concetto'26, IIT (ISM) Dhanbad, with D K Mosi Keeran
-- Stage 3, Vishwakarma Awards 2026-27, Maker Bhavan Foundation
+- Vishwakarma Awards 2026-27, Maker Bhavan Foundation: Stage 3 prototype submitted
 
 ## Industrial training
 
 - TANGEDCO, Valuthur Gas Turbine Power Station (Nov to Dec 2024)
 - Sri Nachammai Cotton Mills, Karaikkudi (May 2024)
 
-## Tools and skills
+## Tools I've used
 
-Power systems, energy monitoring, ESP32, PZEM-004T, IoT, embedded systems, sensors, MATLAB, electrical maintenance
+ESP32 and XIAO ESP32-S3, PZEM-004T, Modbus RTU, sensors and real-time clocks, solid state relays, PCB design in EasyEDA, web dashboards, MATLAB
 
 ## Websites for small businesses
 
