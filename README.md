@@ -2,7 +2,7 @@
 
 I'm an Electrical and Electronics Engineering student at PSG College of Technology, Coimbatore (B.E. Sandwich, 2025 to 2029). I build hardware that measures electrical power, finds faults and shifts loads to cheaper hours, and I test it on real mains.
 
-[Portfolio](https://25e910-a11y.github.io/mutharasappan.github.io/) · [CV](https://25e910-a11y.github.io/mutharasappan.github.io/cv/) · [LinkedIn](https://www.linkedin.com/in/mutharasappan-arunachalam/)
+[Portfolio](https://25e910-a11y.github.io/mutharasappan.github.io/) | [CV](https://25e910-a11y.github.io/mutharasappan.github.io/cv/) | [LinkedIn](https://www.linkedin.com/in/mutharasappan-arunachalam/)
 
 ## Projects
 
