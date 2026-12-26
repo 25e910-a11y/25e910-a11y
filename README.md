@@ -7,7 +7,7 @@ I'm an Electrical and Electronics Engineering student at PSG College of Technolo
 ## Projects
 
 - **[GridSense](https://github.com/25e910-a11y/GridSense):** in a big building, faults are found late, and staff go from board to board to find them. GridSense is designed to show which panel and which phase has the problem. It began as our college project, the IoT Based Power Monitoring and Fault Identification System, and is now our Vishwakarma Awards 2026-27 entry (team of three). The energy meter gave us 282 failed reads before it worked. Then our one-phase prototype logged 3.75 hours of live mains, 1,102 readings, and we submitted it for Stage 3 in December 2026.
-- **[ToD Auto-Pilot](https://25e910-a11y.github.io/mutharasappan.github.io/projects/tod-auto-pilot/):** for our capstone we asked people about their electricity bills. Many knew that some hours cost more, but they had no easy way to act on it. So we built a smart socket that keeps loads off in the peak hours by itself. Version 1 ran one bulb. Version 2 switches three.
+- **[ToD Auto-Pilot](https://25e910-a11y.github.io/mutharasappan.github.io/projects/tod-auto-pilot/):** I surveyed 28 people about their electricity bills. 71% had heard that power can cost more at some hours, but only 18% usually ran heavy appliances late at night. So for our capstone we built a smart socket that keeps loads off in the peak hours by itself. Version 1 ran one bulb. Version 2 switches three.
 - **[River waste capture and source tracing](https://25e910-a11y.github.io/mutharasappan.github.io/projects/river-waste-sparkathon/):** a design that won 1st place at Sparkathon 2.0.
 
 ## Competitions
